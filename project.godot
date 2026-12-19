@@ -1,0 +1,38 @@
+; Engine configuration file.
+; Project Phoenix UI demonstration. Copy res://ui into the game — do not copy res://demo.
+
+config_version=5
+
+[application]
+
+config/name="Project Phoenix UI"
+config/description="Landscape UI package for Warzone Nigeria. Integration-ready Godot 4 interface."
+run/main_scene="res://demo/DemoMain.tscn"
+config/features=PackedStringArray("4.4", "Mobile")
+config/quit_on_go_back=false
+config/icon="res://ui/assets/icons/phoenix_icon.svg"
+
+[autoload]
+
+UIState="*res://ui/scripts/UIState.gd"
+UIManager="*res://ui/scripts/UIManager.gd"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=4
+
+[rendering]
+
+renderer/rendering_method="mobile"
+textures/vram_compression/import_etc2_astc=true
+anti_aliasing/quality/msaa_2d=0
+
+[gui]
+
+theme/custom="res://ui/themes/MilitaryTheme.tres"

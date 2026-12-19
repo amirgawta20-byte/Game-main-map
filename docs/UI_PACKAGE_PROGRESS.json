@@ -1,0 +1,25 @@
+{
+  "project": "Project Phoenix UI",
+  "updated": "2026-10-30",
+  "status": "complete",
+  "godot": "4.4.1",
+  "phases": [
+    {"id": "theme", "status": "done", "notes": "MilitaryTheme.tres imports as a Godot Theme."},
+    {"id": "components", "status": "done", "notes": "MilitaryButton, PlayerCard, WeaponCard, LoadingIndicator, TouchControls."},
+    {"id": "screens", "status": "done", "notes": "23 landscape screens from splash through reconnect."},
+    {"id": "auth-ui", "status": "done", "notes": "Phone OTP, Google, Facebook, recovery, profile photo. Adapters only."},
+    {"id": "hud-touch", "status": "done", "notes": "Gameplay HUD and draggable landscape touch layout."},
+    {"id": "menu-soldier", "status": "done", "notes": "Procedural 3D rig plus AnimationPlayer. attach_external_rig() for the game soldier."},
+    {"id": "device", "status": "done", "notes": "Probe plus frame-time benchmark. 732G starts at 30 FPS and 0.7 scale."},
+    {"id": "contract", "status": "done", "notes": "ui/integration/UIIntegrationContract.md"},
+    {"id": "demo", "status": "done", "notes": "demo/ mocks are the only fake multiplayer data."},
+    {"id": "validate", "status": "done", "notes": "Headless Godot 4.4.1 script compile and scene instantiate, FAILURES 0."},
+    {"id": "package", "status": "done", "notes": "Project-Phoenix-UI.zip"}
+  ],
+  "next_for_game_developer": [
+    "Copy res://ui into the Godot 4 game.",
+    "Implement AuthAdapter, MatchFlowAdapter, ProfileAdapter, SettingsAdapter.",
+    "Call MenuSoldier.attach_external_rig() with the existing soldier.",
+    "Run the device benchmark on a Snapdragon 732G handset before raising the FPS cap."
+  ]
+}

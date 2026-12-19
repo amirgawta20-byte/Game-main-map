@@ -1,0 +1,6 @@
+; Copy to config/supabase.cfg (git-ignored) or to user://supabase.cfg on a device.
+; Use ONLY the project URL and the public anon / publishable key.
+; NEVER put the service_role key or a sb_secret_ key here. SupabaseConfig refuses to load them.
+[supabase]
+url="https://YOUR-PROJECT-REF.supabase.co"
+anon_key="YOUR-PUBLIC-ANON-OR-PUBLISHABLE-KEY"

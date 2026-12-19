@@ -1,0 +1,53 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://ui/scenes/MenuSoldier.gd" id="1_script"]
+
+[sub_resource type="ProceduralSkyMaterial" id="SkyMat"]
+sky_top_color = Color(0.16, 0.18, 0.28, 1)
+sky_horizon_color = Color(0.86, 0.42, 0.2, 1)
+ground_bottom_color = Color(0.05, 0.04, 0.03, 1)
+ground_horizon_color = Color(0.35, 0.2, 0.12, 1)
+sun_angle_max = 28.0
+
+[sub_resource type="Sky" id="Sky"]
+sky_material = SubResource("SkyMat")
+
+[sub_resource type="Environment" id="Env"]
+background_mode = 0
+ambient_light_source = 3
+ambient_light_color = Color(0.95, 0.62, 0.38, 1)
+ambient_light_energy = 0.55
+tonemap_mode = 2
+ssao_enabled = false
+
+[node name="MenuSoldier" type="Node3D"]
+script = ExtResource("1_script")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Env")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(0.961262, 0, 0.275637, 0.045, 0.986, -0.157, -0.2718, 0.163, 0.948, 0.72, 1.42, 2.55)
+fov = 36.0
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.866, -0.25, 0.433, 0, 0.866, 0.5, -0.5, -0.433, 0.75, 2, 3.2, 1.4)
+light_color = Color(1, 0.72, 0.42, 1)
+light_energy = 1.6
+shadow_enabled = true
+
+[node name="Rim" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2, 1.6, 1.2)
+light_color = Color(0.45, 0.62, 1, 1)
+light_energy = 0.8
+omni_range = 6.0
+
+[node name="Soldier" type="Node3D" parent="."]
+
+[node name="ExternalRigMount" type="Node3D" parent="."]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+
+[node name="Ground" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.04, 0)
+size = Vector3(6, 0.08, 4)

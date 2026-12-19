@@ -1,0 +1,32 @@
+# Godot 4
+.godot/
+.import/
+*.translation
+export.cfg
+export_credentials.cfg
+*.tmp
+
+# Android / build output
+android/build/
+build/
+*.apk
+*.aab
+*.idsig
+*.keystore
+*.jks
+
+# Secrets and local configuration (templates ending in .example ARE committed)
+.env
+.env.*
+!.env.example
+config/supabase.cfg
+supabase/.temp/
+supabase/.branches/
+*service_role*
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp

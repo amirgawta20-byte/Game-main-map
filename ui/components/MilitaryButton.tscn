@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://ui/components/MilitaryButton.gd" id="1_script"]
+
+[node name="MilitaryButton" type="Button"]
+custom_minimum_size = Vector2(180, 48)
+theme_type_variation = &"MilitaryButton"
+text = "ACTION"
+alignment = 0
+script = ExtResource("1_script")
